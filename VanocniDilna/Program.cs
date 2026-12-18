@@ -9,6 +9,12 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         PrintGreeting();
 
+        List<string> gifts = LoadGifts();
+        PrintGifts(gifts);
+        PrintGiftCount(gifts);
+
+        Console.ReadLine();
+
         static void PrintGreeting()
         {
             Console.WriteLine("Veselé Vánoce!");
