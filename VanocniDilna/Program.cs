@@ -1,4 +1,6 @@
-﻿namespace VanocniDilna;
+﻿using System.Globalization;
+
+namespace VanocniDilna;
 
 class Program
 {
@@ -27,6 +29,23 @@ class Program
             }
 
             return gifts;
+        }
+
+        static void PrintGifts(List<string> gifts)
+        {
+            Console.WriteLine();
+            Console.WriteLine("Seznam dárků:");
+
+            if (gifts.Count == 0)
+            {
+                Console.WriteLine("Žádné dárky nebyly zadány.");
+                return;
+            }
+
+            for (int i = 0; i < gifts.Count; i++)
+            {
+                Console.WriteLine($"{i + 1}. {gifts[i]}");
+            }
         }
     }
 }
