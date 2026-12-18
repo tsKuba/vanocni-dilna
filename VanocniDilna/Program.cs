@@ -9,7 +9,7 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         PrintGreeting();
 
-        List<string> gifts = LoadGifts();
+        List<Darek> gifts = LoadGifts();
         PrintGifts(gifts);
         PrintGiftCount(gifts);
 
@@ -20,17 +20,19 @@ class Program
             Console.WriteLine("Veselé Vánoce!!!");
         }
 
-        static List<string> LoadGifts()
+        static List<Darek> LoadGifts()
         {
-            List<string> gifts = new List<string>();
+            List<Darek> gifts = new List<Darek>();
             Console.WriteLine("Co Ježíšek nadělí? (Prázdný řádek ukončí zadávání.)");
             while (true)
             {
+                Console.Write("Dárek: ");
                 string? input = Console.ReadLine();
                 if (string.IsNullOrWhiteSpace(input))
                 {
                     break;
                 }
+                string name = 
                 gifts.Add(input.Trim());
             }
 
