@@ -47,5 +47,10 @@ class Program
                 Console.WriteLine($"{i + 1}. {gifts[i]}");
             }
         }
+
+        static void PrintGiftCount(List<string> gifts)
+        {
+            Console.WriteLine($"Celkem dárků: {gifts.Count}");
+        }
     }
 }
