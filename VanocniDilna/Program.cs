@@ -17,7 +17,7 @@ class Program
 
         static void PrintGreeting()
         {
-            Console.WriteLine("Veselé Vánoce!");
+            Console.WriteLine("Veselé Vánoce!!!");
         }
 
         static List<string> LoadGifts()
